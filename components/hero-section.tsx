@@ -1,9 +1,13 @@
 import { Button } from "@/components/ui/button"
 import { FlowDiagram } from "@/components/flow-diagram"
+import { ParticleNetwork } from "@/components/particle-network"
 
 export function HeroSection() {
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center px-6 py-20 overflow-hidden">
+      {/* Particle Network Background */}
+      <ParticleNetwork />
+
       {/* Background gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#0cc0df]/5 via-transparent to-[#0cc0df]/10 pointer-events-none" />
 
